@@ -1,0 +1,15 @@
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+}
+span{
+    font-size: 55px;
+    cursor: pointer;
+}
+.colored{
+    color: rgb(210, 151, 42);
+}
+.unColor{
+    color: #000;
+}
