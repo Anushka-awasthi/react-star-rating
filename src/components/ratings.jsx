@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-const Rating = () => {
+const Rating = ({ totalStars }) => {
   const [rating, setRating] = useState(0);
   const [hover, setHover] = useState(0);
 
@@ -8,7 +8,7 @@ const Rating = () => {
   // console.log(rating)
 
 
-  let arr = new Array(5).fill(0)
+  let arr = new Array(totalStars).fill(0)
   return (
     <div className='container'>
       {

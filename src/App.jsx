@@ -6,7 +6,7 @@ import Rating from './components/ratings'
 export const App = () => {
   return (
     <div>
-      <Rating />
+   <Rating totalStars={10} />
     </div>
   )
 }
